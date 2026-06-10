@@ -1,7 +1,9 @@
 # MiOSLite
 
 > [!NOTE]
-> Este projeto ainda está em fase inicial de desenvolvimento.
+> This repository has been migrated to Codeberg, please see: https://codeberg.org/bluice/mioslite
+
+Este projeto ainda está em fase inicial de desenvolvimento.
 
 Estou reescrevendo um sistema operacional que desenvolvi quando era mais novo. Infelizmente, não tenho mais os códigos que criei na época, eu havia armazenado eles em um disquete, que infelizmente não funciona mais.
 
@@ -10,12 +12,6 @@ Por isso, estou desenvolvendo esse projeto totalmente do zero, em Assembly e C. 
 É um projeto pequeno, que terá uma interface gráfica simples, a ideia é apenas demonstrar os primeiros passos no desenvolvimento de um sistema operacional.
 
 Como vou fazer isso em meu tempo livre, deve demorar um pouco até o lançamento, mas, conforme for desenvolvendo, vou atualizando este repositório mostrando a evolução do código.
-
-## Método Vibe Coding
-
-Quando eu iniciei meus estudos em programação, comecei com Assembly e C, na época usava Internet discada, hoje com o avanço da tecnologia, podemos desenvolver um sistema operacional com mais rapidez, além de ter muito conteúdo na Internet, velocidade de banda larga muito maior, temos as LLMs (IA).
-
-Nessa nova atualização do projeto, no desenvolvimento do mini terminal, passei a usar as LLMs para acelerar o desenvolvimento, usando somente nas partes que são mais necessárias, cada código é testado e corrigido manualmente.
 
 ## Compilação
 
