@@ -1,9 +1,9 @@
 # MiOSLite
 
-> [!NOTE]
-> This repository has been migrated to Codeberg, please see: https://codeberg.org/bluice/mioslite
+<!-- Badge opcional para deixar claro visualmente -->
+![Status](https://img.shields.io/badge/status-arquivado--archived-red.svg)
 
-Este projeto ainda está em fase inicial de desenvolvimento.
+> **Aviso importante:** Esta software foi **oficialmente arquivado** e não receberá mais atualizações, correções de bugs ou suporte para novas versões.
 
 Estou reescrevendo um sistema operacional que desenvolvi quando era mais novo. Infelizmente, não tenho mais os códigos que criei na época, eu havia armazenado eles em um disquete, que infelizmente não funciona mais.
 
